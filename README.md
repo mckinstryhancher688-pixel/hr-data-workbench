@@ -129,3 +129,7 @@ Python 依赖完整锁定在 `requirements.txt`，前端锁定在 `package-lock.
 ## 2026-11-01 岗位交接融合
 
 招聘岗位可通过显式确认的 JSON 交接包连接新人成长计划。操作、权限、验证与学习练习见 [融合版使用与学习](docs/JOB_HANDOFF.md)。
+
+## 许可
+
+本项目自身代码采用 GPL-3.0-or-later，许可全文见 [LICENSE](LICENSE)。第三方组件保留各自许可，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
