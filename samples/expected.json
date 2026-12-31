@@ -1,0 +1,4802 @@
+[
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 2,
+    "values": {
+      "name": "合成人员001",
+      "phone": "19900000001",
+      "email": "person1@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 3,
+    "values": {
+      "name": "合成人员002",
+      "phone": "19900000002",
+      "email": "person2@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 4,
+    "values": {
+      "name": "",
+      "phone": "19900000003",
+      "email": "person3@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 5,
+    "values": {
+      "name": "合成人员004",
+      "phone": "19900000004",
+      "email": "person4@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "9月18日",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 6,
+    "values": {
+      "name": "合成人员005",
+      "phone": "19900000005",
+      "email": "invalid-email",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 7,
+    "values": {
+      "name": "合成人员006",
+      "phone": "1.99E+10",
+      "email": "person6@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 8,
+    "values": {
+      "name": "合成人员007",
+      "phone": "19900000007",
+      "email": "person7@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "=1+1"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 9,
+    "values": {
+      "name": "合成人员008",
+      "phone": "19900000008",
+      "email": "person8@example.invalid",
+      "job": "",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 10,
+    "values": {
+      "name": "合成人员009",
+      "phone": "19900000009",
+      "email": "person9@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 11,
+    "values": {
+      "name": "合成人员010",
+      "phone": "19900000010",
+      "email": "person10@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 12,
+    "values": {
+      "name": "合成人员011",
+      "phone": "19900000011",
+      "email": "person11@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 13,
+    "values": {
+      "name": "合成人员012",
+      "phone": "19900000012",
+      "email": "person12@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 14,
+    "values": {
+      "name": "合成人员013",
+      "phone": "19900000013",
+      "email": "person13@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 15,
+    "values": {
+      "name": "合成人员014",
+      "phone": "19900000014",
+      "email": "person14@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 16,
+    "values": {
+      "name": "合成人员015",
+      "phone": "19900000015",
+      "email": "person15@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 17,
+    "values": {
+      "name": "合成人员016",
+      "phone": "19900000016",
+      "email": "person16@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 18,
+    "values": {
+      "name": "合成人员017",
+      "phone": "19900000017",
+      "email": "person17@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 19,
+    "values": {
+      "name": "合成人员018",
+      "phone": "19900000018",
+      "email": "person18@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 20,
+    "values": {
+      "name": "合成人员019",
+      "phone": "19900000019",
+      "email": "person19@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 21,
+    "values": {
+      "name": "合成人员020",
+      "phone": "19900000020",
+      "email": "person20@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 22,
+    "values": {
+      "name": "合成人员021",
+      "phone": "19900000021",
+      "email": "person21@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 23,
+    "values": {
+      "name": "合成人员022",
+      "phone": "19900000022",
+      "email": "person22@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 24,
+    "values": {
+      "name": "合成人员023",
+      "phone": "19900000023",
+      "email": "person23@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 25,
+    "values": {
+      "name": "合成人员024",
+      "phone": "19900000024",
+      "email": "person24@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 26,
+    "values": {
+      "name": "合成人员025",
+      "phone": "19900000025",
+      "email": "person25@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 27,
+    "values": {
+      "name": "合成人员026",
+      "phone": "19900000026",
+      "email": "person26@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 28,
+    "values": {
+      "name": "合成人员027",
+      "phone": "19900000027",
+      "email": "person27@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 29,
+    "values": {
+      "name": "合成人员028",
+      "phone": "19900000028",
+      "email": "person28@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 30,
+    "values": {
+      "name": "合成人员029",
+      "phone": "19900000029",
+      "email": "person29@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 31,
+    "values": {
+      "name": "合成人员030",
+      "phone": "19900000030",
+      "email": "person30@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 32,
+    "values": {
+      "name": "合成人员031",
+      "phone": "19900000031",
+      "email": "person31@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 33,
+    "values": {
+      "name": "合成人员032",
+      "phone": "19900000032",
+      "email": "person32@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 34,
+    "values": {
+      "name": "合成人员033",
+      "phone": "19900000033",
+      "email": "person33@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 35,
+    "values": {
+      "name": "合成人员034",
+      "phone": "19900000034",
+      "email": "person34@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 36,
+    "values": {
+      "name": "合成人员035",
+      "phone": "19900000035",
+      "email": "person35@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 37,
+    "values": {
+      "name": "合成人员036",
+      "phone": "19900000036",
+      "email": "person36@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 38,
+    "values": {
+      "name": "合成人员037",
+      "phone": "19900000037",
+      "email": "person37@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 39,
+    "values": {
+      "name": "合成人员038",
+      "phone": "19900000038",
+      "email": "person38@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 40,
+    "values": {
+      "name": "合成人员039",
+      "phone": "19900000039",
+      "email": "person39@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 41,
+    "values": {
+      "name": "合成人员040",
+      "phone": "19900000040",
+      "email": "person40@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 42,
+    "values": {
+      "name": "合成人员041",
+      "phone": "19900000041",
+      "email": "person41@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 43,
+    "values": {
+      "name": "合成人员042",
+      "phone": "19900000042",
+      "email": "person42@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 44,
+    "values": {
+      "name": "合成人员043",
+      "phone": "19900000043",
+      "email": "person43@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 45,
+    "values": {
+      "name": "合成人员044",
+      "phone": "19900000044",
+      "email": "person44@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 46,
+    "values": {
+      "name": "合成人员045",
+      "phone": "19900000045",
+      "email": "person45@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 47,
+    "values": {
+      "name": "合成人员046",
+      "phone": "19900000046",
+      "email": "person46@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 48,
+    "values": {
+      "name": "合成人员047",
+      "phone": "19900000047",
+      "email": "person47@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 49,
+    "values": {
+      "name": "合成人员048",
+      "phone": "19900000048",
+      "email": "person48@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 50,
+    "values": {
+      "name": "合成人员049",
+      "phone": "19900000049",
+      "email": "person49@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 51,
+    "values": {
+      "name": "合成人员050",
+      "phone": "19900000050",
+      "email": "person50@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 52,
+    "values": {
+      "name": "合成人员051",
+      "phone": "19900000051",
+      "email": "person51@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 53,
+    "values": {
+      "name": "合成人员052",
+      "phone": "19900000052",
+      "email": "person52@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 54,
+    "values": {
+      "name": "合成人员053",
+      "phone": "19900000053",
+      "email": "person53@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 55,
+    "values": {
+      "name": "合成人员054",
+      "phone": "19900000054",
+      "email": "person54@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 56,
+    "values": {
+      "name": "合成人员055",
+      "phone": "19900000055",
+      "email": "person55@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 57,
+    "values": {
+      "name": "合成人员056",
+      "phone": "19900000056",
+      "email": "person56@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 58,
+    "values": {
+      "name": "合成人员057",
+      "phone": "19900000057",
+      "email": "person57@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 59,
+    "values": {
+      "name": "合成人员058",
+      "phone": "19900000058",
+      "email": "person58@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 60,
+    "values": {
+      "name": "合成人员059",
+      "phone": "19900000059",
+      "email": "person59@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 61,
+    "values": {
+      "name": "合成人员060",
+      "phone": "19900000060",
+      "email": "person60@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 62,
+    "values": {
+      "name": "合成人员061",
+      "phone": "19900000061",
+      "email": "person61@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 63,
+    "values": {
+      "name": "合成人员062",
+      "phone": "19900000062",
+      "email": "person62@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 64,
+    "values": {
+      "name": "合成人员063",
+      "phone": "19900000063",
+      "email": "person63@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 65,
+    "values": {
+      "name": "合成人员064",
+      "phone": "19900000064",
+      "email": "person64@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 66,
+    "values": {
+      "name": "合成人员065",
+      "phone": "19900000065",
+      "email": "person65@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 67,
+    "values": {
+      "name": "合成人员066",
+      "phone": "19900000066",
+      "email": "person66@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 68,
+    "values": {
+      "name": "合成人员067",
+      "phone": "19900000067",
+      "email": "person67@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 69,
+    "values": {
+      "name": "合成人员068",
+      "phone": "19900000068",
+      "email": "person68@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 70,
+    "values": {
+      "name": "合成人员069",
+      "phone": "19900000069",
+      "email": "person69@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 71,
+    "values": {
+      "name": "合成人员070",
+      "phone": "19900000070",
+      "email": "person70@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 72,
+    "values": {
+      "name": "合成人员071",
+      "phone": "19900000071",
+      "email": "person71@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 73,
+    "values": {
+      "name": "合成人员072",
+      "phone": "19900000072",
+      "email": "person72@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 74,
+    "values": {
+      "name": "合成人员073",
+      "phone": "19900000073",
+      "email": "person73@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 75,
+    "values": {
+      "name": "合成人员074",
+      "phone": "19900000074",
+      "email": "person74@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 76,
+    "values": {
+      "name": "合成人员075",
+      "phone": "19900000075",
+      "email": "person75@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 77,
+    "values": {
+      "name": "合成人员076",
+      "phone": "19900000076",
+      "email": "person76@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 78,
+    "values": {
+      "name": "合成人员077",
+      "phone": "19900000077",
+      "email": "person77@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 79,
+    "values": {
+      "name": "合成人员078",
+      "phone": "19900000078",
+      "email": "person78@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 80,
+    "values": {
+      "name": "合成人员079",
+      "phone": "19900000079",
+      "email": "person79@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 81,
+    "values": {
+      "name": "合成人员080",
+      "phone": "19900000080",
+      "email": "person80@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 82,
+    "values": {
+      "name": "合成人员081",
+      "phone": "19900000081",
+      "email": "person81@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 83,
+    "values": {
+      "name": "合成人员082",
+      "phone": "19900000082",
+      "email": "person82@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 84,
+    "values": {
+      "name": "合成人员083",
+      "phone": "19900000083",
+      "email": "person83@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 85,
+    "values": {
+      "name": "合成人员084",
+      "phone": "19900000084",
+      "email": "person84@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 86,
+    "values": {
+      "name": "合成人员085",
+      "phone": "19900000085",
+      "email": "person85@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 87,
+    "values": {
+      "name": "合成人员086",
+      "phone": "19900000086",
+      "email": "person86@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 88,
+    "values": {
+      "name": "合成人员087",
+      "phone": "19900000087",
+      "email": "person87@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 89,
+    "values": {
+      "name": "合成人员088",
+      "phone": "19900000088",
+      "email": "person88@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 90,
+    "values": {
+      "name": "合成人员089",
+      "phone": "19900000089",
+      "email": "person89@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 91,
+    "values": {
+      "name": "合成人员090",
+      "phone": "19900000090",
+      "email": "person90@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 92,
+    "values": {
+      "name": "合成人员091",
+      "phone": "19900000091",
+      "email": "person91@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 93,
+    "values": {
+      "name": "合成人员092",
+      "phone": "19900000092",
+      "email": "person92@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 94,
+    "values": {
+      "name": "合成人员093",
+      "phone": "19900000093",
+      "email": "person93@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 95,
+    "values": {
+      "name": "合成人员094",
+      "phone": "19900000094",
+      "email": "person94@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 96,
+    "values": {
+      "name": "合成人员095",
+      "phone": "19900000095",
+      "email": "person95@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 97,
+    "values": {
+      "name": "合成人员096",
+      "phone": "19900000096",
+      "email": "person96@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 98,
+    "values": {
+      "name": "合成人员097",
+      "phone": "19900000097",
+      "email": "person97@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 99,
+    "values": {
+      "name": "合成人员098",
+      "phone": "19900000098",
+      "email": "person98@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 100,
+    "values": {
+      "name": "合成人员099",
+      "phone": "19900000099",
+      "email": "person99@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "01-渠道名单.xlsx",
+    "row": 101,
+    "values": {
+      "name": "合成人员100",
+      "phone": "19900000100",
+      "email": "person100@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 3,
+    "values": {
+      "name": "合成人员001",
+      "phone": "19900000001",
+      "email": "person1@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 4,
+    "values": {
+      "name": "合成人员002",
+      "phone": "19900000002",
+      "email": "person2@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "二次核查记录，合并需选择备注"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 5,
+    "values": {
+      "name": "合成人员003",
+      "phone": "19900000003",
+      "email": "person3@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 6,
+    "values": {
+      "name": "合成人员004",
+      "phone": "19900000004",
+      "email": "person4@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 7,
+    "values": {
+      "name": "合成人员005",
+      "phone": "19900000005",
+      "email": "person5@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 8,
+    "values": {
+      "name": "合成人员006",
+      "phone": "19900000006",
+      "email": "person6@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 9,
+    "values": {
+      "name": "合成人员007",
+      "phone": "19900000007",
+      "email": "person7@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 10,
+    "values": {
+      "name": "合成人员008",
+      "phone": "19900000008",
+      "email": "person8@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 11,
+    "values": {
+      "name": "合成人员009",
+      "phone": "19900000009",
+      "email": "person9@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 12,
+    "values": {
+      "name": "合成人员010",
+      "phone": "19900000010",
+      "email": "person10@example.invalid",
+      "job": "招聘专员",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 13,
+    "values": {
+      "name": "合成人员011",
+      "phone": "19900000011",
+      "email": "person11@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 14,
+    "values": {
+      "name": "合成人员012",
+      "phone": "19900000012",
+      "email": "another@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 15,
+    "values": {
+      "name": "合成人员013",
+      "phone": "19900000013",
+      "email": "person13@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 16,
+    "values": {
+      "name": "合成人员014",
+      "phone": "19900000014",
+      "email": "person14@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 17,
+    "values": {
+      "name": "合成人员015",
+      "phone": "19900000015",
+      "email": "person15@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 18,
+    "values": {
+      "name": "合成人员016",
+      "phone": "19900000016",
+      "email": "person16@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 19,
+    "values": {
+      "name": "合成人员017",
+      "phone": "19900000017",
+      "email": "person17@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 20,
+    "values": {
+      "name": "合成人员018",
+      "phone": "19900000018",
+      "email": "person18@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 21,
+    "values": {
+      "name": "合成人员019",
+      "phone": "19900000019",
+      "email": "person19@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 22,
+    "values": {
+      "name": "合成人员020",
+      "phone": "19900000020",
+      "email": "person20@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 23,
+    "values": {
+      "name": "合成人员121",
+      "phone": "19900000121",
+      "email": "person121@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 24,
+    "values": {
+      "name": "合成人员122",
+      "phone": "19900000122",
+      "email": "person122@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 25,
+    "values": {
+      "name": "合成人员123",
+      "phone": "19900000123",
+      "email": "person123@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 26,
+    "values": {
+      "name": "合成人员124",
+      "phone": "19900000124",
+      "email": "person124@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 27,
+    "values": {
+      "name": "合成人员125",
+      "phone": "19900000125",
+      "email": "person125@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 28,
+    "values": {
+      "name": "合成人员126",
+      "phone": "19900000126",
+      "email": "person126@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 29,
+    "values": {
+      "name": "合成人员127",
+      "phone": "19900000127",
+      "email": "person127@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 30,
+    "values": {
+      "name": "合成人员128",
+      "phone": "19900000128",
+      "email": "person128@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 31,
+    "values": {
+      "name": "合成人员129",
+      "phone": "19900000129",
+      "email": "person129@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 32,
+    "values": {
+      "name": "合成人员130",
+      "phone": "19900000130",
+      "email": "person130@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 33,
+    "values": {
+      "name": "合成人员131",
+      "phone": "19900000131",
+      "email": "person131@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 34,
+    "values": {
+      "name": "合成人员132",
+      "phone": "19900000132",
+      "email": "person132@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 35,
+    "values": {
+      "name": "合成人员133",
+      "phone": "19900000133",
+      "email": "person133@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 36,
+    "values": {
+      "name": "合成人员134",
+      "phone": "19900000134",
+      "email": "person134@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 37,
+    "values": {
+      "name": "合成人员135",
+      "phone": "19900000135",
+      "email": "person135@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 38,
+    "values": {
+      "name": "合成人员136",
+      "phone": "19900000136",
+      "email": "person136@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 39,
+    "values": {
+      "name": "合成人员137",
+      "phone": "19900000137",
+      "email": "person137@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 40,
+    "values": {
+      "name": "合成人员138",
+      "phone": "19900000138",
+      "email": "person138@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 41,
+    "values": {
+      "name": "合成人员139",
+      "phone": "19900000139",
+      "email": "person139@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 42,
+    "values": {
+      "name": "合成人员140",
+      "phone": "19900000140",
+      "email": "person140@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 43,
+    "values": {
+      "name": "合成人员141",
+      "phone": "19900000141",
+      "email": "person141@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 44,
+    "values": {
+      "name": "合成人员142",
+      "phone": "19900000142",
+      "email": "person142@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 45,
+    "values": {
+      "name": "合成人员143",
+      "phone": "19900000143",
+      "email": "person143@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 46,
+    "values": {
+      "name": "合成人员144",
+      "phone": "19900000144",
+      "email": "person144@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 47,
+    "values": {
+      "name": "合成人员145",
+      "phone": "19900000145",
+      "email": "person145@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 48,
+    "values": {
+      "name": "合成人员146",
+      "phone": "19900000146",
+      "email": "person146@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 49,
+    "values": {
+      "name": "合成人员147",
+      "phone": "19900000147",
+      "email": "person147@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 50,
+    "values": {
+      "name": "合成人员148",
+      "phone": "19900000148",
+      "email": "person148@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 51,
+    "values": {
+      "name": "合成人员149",
+      "phone": "19900000149",
+      "email": "person149@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 52,
+    "values": {
+      "name": "合成人员150",
+      "phone": "19900000150",
+      "email": "person150@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 53,
+    "values": {
+      "name": "合成人员151",
+      "phone": "19900000151",
+      "email": "person151@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 54,
+    "values": {
+      "name": "合成人员152",
+      "phone": "19900000152",
+      "email": "person152@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 55,
+    "values": {
+      "name": "合成人员153",
+      "phone": "19900000153",
+      "email": "person153@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 56,
+    "values": {
+      "name": "合成人员154",
+      "phone": "19900000154",
+      "email": "person154@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 57,
+    "values": {
+      "name": "合成人员155",
+      "phone": "19900000155",
+      "email": "person155@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 58,
+    "values": {
+      "name": "合成人员156",
+      "phone": "19900000156",
+      "email": "person156@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 59,
+    "values": {
+      "name": "合成人员157",
+      "phone": "19900000157",
+      "email": "person157@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 60,
+    "values": {
+      "name": "合成人员158",
+      "phone": "19900000158",
+      "email": "person158@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 61,
+    "values": {
+      "name": "合成人员159",
+      "phone": "19900000159",
+      "email": "person159@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 62,
+    "values": {
+      "name": "合成人员160",
+      "phone": "19900000160",
+      "email": "person160@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 63,
+    "values": {
+      "name": "合成人员161",
+      "phone": "19900000161",
+      "email": "person161@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 64,
+    "values": {
+      "name": "合成人员162",
+      "phone": "19900000162",
+      "email": "person162@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 65,
+    "values": {
+      "name": "合成人员163",
+      "phone": "19900000163",
+      "email": "person163@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 66,
+    "values": {
+      "name": "合成人员164",
+      "phone": "19900000164",
+      "email": "person164@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 67,
+    "values": {
+      "name": "合成人员165",
+      "phone": "19900000165",
+      "email": "person165@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 68,
+    "values": {
+      "name": "合成人员166",
+      "phone": "19900000166",
+      "email": "person166@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 69,
+    "values": {
+      "name": "合成人员167",
+      "phone": "19900000167",
+      "email": "person167@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 70,
+    "values": {
+      "name": "合成人员168",
+      "phone": "19900000168",
+      "email": "person168@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 71,
+    "values": {
+      "name": "合成人员169",
+      "phone": "19900000169",
+      "email": "person169@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 72,
+    "values": {
+      "name": "合成人员170",
+      "phone": "19900000170",
+      "email": "person170@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 73,
+    "values": {
+      "name": "合成人员171",
+      "phone": "19900000171",
+      "email": "person171@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 74,
+    "values": {
+      "name": "合成人员172",
+      "phone": "19900000172",
+      "email": "person172@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 75,
+    "values": {
+      "name": "合成人员173",
+      "phone": "19900000173",
+      "email": "person173@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 76,
+    "values": {
+      "name": "合成人员174",
+      "phone": "19900000174",
+      "email": "person174@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 77,
+    "values": {
+      "name": "合成人员175",
+      "phone": "19900000175",
+      "email": "person175@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 78,
+    "values": {
+      "name": "合成人员176",
+      "phone": "19900000176",
+      "email": "person176@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 79,
+    "values": {
+      "name": "合成人员177",
+      "phone": "19900000177",
+      "email": "person177@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 80,
+    "values": {
+      "name": "合成人员178",
+      "phone": "19900000178",
+      "email": "person178@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 81,
+    "values": {
+      "name": "合成人员179",
+      "phone": "19900000179",
+      "email": "person179@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 82,
+    "values": {
+      "name": "合成人员180",
+      "phone": "19900000180",
+      "email": "person180@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 83,
+    "values": {
+      "name": "合成人员181",
+      "phone": "19900000181",
+      "email": "person181@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 84,
+    "values": {
+      "name": "合成人员182",
+      "phone": "19900000182",
+      "email": "person182@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 85,
+    "values": {
+      "name": "合成人员183",
+      "phone": "19900000183",
+      "email": "person183@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 86,
+    "values": {
+      "name": "合成人员184",
+      "phone": "19900000184",
+      "email": "person184@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 87,
+    "values": {
+      "name": "合成人员185",
+      "phone": "19900000185",
+      "email": "person185@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 88,
+    "values": {
+      "name": "合成人员186",
+      "phone": "19900000186",
+      "email": "person186@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 89,
+    "values": {
+      "name": "合成人员187",
+      "phone": "19900000187",
+      "email": "person187@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 90,
+    "values": {
+      "name": "合成人员188",
+      "phone": "19900000188",
+      "email": "person188@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 91,
+    "values": {
+      "name": "合成人员189",
+      "phone": "19900000189",
+      "email": "person189@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 92,
+    "values": {
+      "name": "合成人员190",
+      "phone": "19900000190",
+      "email": "person190@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 93,
+    "values": {
+      "name": "合成人员191",
+      "phone": "19900000191",
+      "email": "person191@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 94,
+    "values": {
+      "name": "合成人员192",
+      "phone": "19900000192",
+      "email": "person192@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 95,
+    "values": {
+      "name": "合成人员193",
+      "phone": "19900000193",
+      "email": "person193@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 96,
+    "values": {
+      "name": "合成人员194",
+      "phone": "19900000194",
+      "email": "person194@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 97,
+    "values": {
+      "name": "合成人员195",
+      "phone": "19900000195",
+      "email": "person195@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 98,
+    "values": {
+      "name": "合成人员196",
+      "phone": "19900000196",
+      "email": "person196@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 99,
+    "values": {
+      "name": "合成人员197",
+      "phone": "19900000197",
+      "email": "person197@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 100,
+    "values": {
+      "name": "合成人员198",
+      "phone": "19900000198",
+      "email": "person198@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 101,
+    "values": {
+      "name": "合成人员199",
+      "phone": "19900000199",
+      "email": "person199@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "02-面试名单.xlsx",
+    "row": 102,
+    "values": {
+      "name": "合成人员200",
+      "phone": "19900000200",
+      "email": "person200@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 2,
+    "values": {
+      "name": "合成人员001",
+      "phone": "19900000201",
+      "email": "person201@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 3,
+    "values": {
+      "name": "合成人员202",
+      "phone": "",
+      "email": "",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 4,
+    "values": {
+      "name": "合成人员203",
+      "phone": "19900000203",
+      "email": "person203@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 5,
+    "values": {
+      "name": "合成人员204",
+      "phone": "19900000204",
+      "email": "person204@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 6,
+    "values": {
+      "name": "合成人员205",
+      "phone": "19900000205",
+      "email": "person205@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 7,
+    "values": {
+      "name": "合成人员206",
+      "phone": "19900000206",
+      "email": "person206@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 8,
+    "values": {
+      "name": "合成人员207",
+      "phone": "19900000207",
+      "email": "person207@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 9,
+    "values": {
+      "name": "合成人员208",
+      "phone": "19900000208",
+      "email": "person208@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 10,
+    "values": {
+      "name": "合成人员209",
+      "phone": "19900000209",
+      "email": "person209@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 11,
+    "values": {
+      "name": "合成人员210",
+      "phone": "19900000210",
+      "email": "person210@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 12,
+    "values": {
+      "name": "合成人员211",
+      "phone": "19900000211",
+      "email": "person211@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 13,
+    "values": {
+      "name": "合成人员212",
+      "phone": "19900000212",
+      "email": "person212@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 14,
+    "values": {
+      "name": "合成人员213",
+      "phone": "19900000213",
+      "email": "person213@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 15,
+    "values": {
+      "name": "合成人员214",
+      "phone": "19900000214",
+      "email": "person214@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 16,
+    "values": {
+      "name": "合成人员215",
+      "phone": "19900000215",
+      "email": "person215@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 17,
+    "values": {
+      "name": "合成人员216",
+      "phone": "19900000216",
+      "email": "person216@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 18,
+    "values": {
+      "name": "合成人员217",
+      "phone": "19900000217",
+      "email": "person217@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 19,
+    "values": {
+      "name": "合成人员218",
+      "phone": "19900000218",
+      "email": "person218@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 20,
+    "values": {
+      "name": "合成人员219",
+      "phone": "19900000219",
+      "email": "person219@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 21,
+    "values": {
+      "name": "合成人员220",
+      "phone": "19900000220",
+      "email": "person220@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 22,
+    "values": {
+      "name": "合成人员221",
+      "phone": "19900000221",
+      "email": "person221@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 23,
+    "values": {
+      "name": "合成人员222",
+      "phone": "19900000222",
+      "email": "person222@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 24,
+    "values": {
+      "name": "合成人员223",
+      "phone": "19900000223",
+      "email": "person223@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 25,
+    "values": {
+      "name": "合成人员224",
+      "phone": "19900000224",
+      "email": "person224@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 26,
+    "values": {
+      "name": "合成人员225",
+      "phone": "19900000225",
+      "email": "person225@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 27,
+    "values": {
+      "name": "合成人员226",
+      "phone": "19900000226",
+      "email": "person226@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 28,
+    "values": {
+      "name": "合成人员227",
+      "phone": "19900000227",
+      "email": "person227@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 29,
+    "values": {
+      "name": "合成人员228",
+      "phone": "19900000228",
+      "email": "person228@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 30,
+    "values": {
+      "name": "合成人员229",
+      "phone": "19900000229",
+      "email": "person229@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 31,
+    "values": {
+      "name": "合成人员230",
+      "phone": "19900000230",
+      "email": "person230@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 32,
+    "values": {
+      "name": "合成人员231",
+      "phone": "19900000231",
+      "email": "person231@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 33,
+    "values": {
+      "name": "合成人员232",
+      "phone": "19900000232",
+      "email": "person232@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 34,
+    "values": {
+      "name": "合成人员233",
+      "phone": "19900000233",
+      "email": "person233@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 35,
+    "values": {
+      "name": "合成人员234",
+      "phone": "19900000234",
+      "email": "person234@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 36,
+    "values": {
+      "name": "合成人员235",
+      "phone": "19900000235",
+      "email": "person235@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 37,
+    "values": {
+      "name": "合成人员236",
+      "phone": "19900000236",
+      "email": "person236@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 38,
+    "values": {
+      "name": "合成人员237",
+      "phone": "19900000237",
+      "email": "person237@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 39,
+    "values": {
+      "name": "合成人员238",
+      "phone": "19900000238",
+      "email": "person238@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 40,
+    "values": {
+      "name": "合成人员239",
+      "phone": "19900000239",
+      "email": "person239@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 41,
+    "values": {
+      "name": "合成人员240",
+      "phone": "19900000240",
+      "email": "person240@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 42,
+    "values": {
+      "name": "合成人员241",
+      "phone": "19900000241",
+      "email": "person241@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 43,
+    "values": {
+      "name": "合成人员242",
+      "phone": "19900000242",
+      "email": "person242@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 44,
+    "values": {
+      "name": "合成人员243",
+      "phone": "19900000243",
+      "email": "person243@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 45,
+    "values": {
+      "name": "合成人员244",
+      "phone": "19900000244",
+      "email": "person244@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 46,
+    "values": {
+      "name": "合成人员245",
+      "phone": "19900000245",
+      "email": "person245@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 47,
+    "values": {
+      "name": "合成人员246",
+      "phone": "19900000246",
+      "email": "person246@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 48,
+    "values": {
+      "name": "合成人员247",
+      "phone": "19900000247",
+      "email": "person247@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 49,
+    "values": {
+      "name": "合成人员248",
+      "phone": "19900000248",
+      "email": "person248@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 50,
+    "values": {
+      "name": "合成人员249",
+      "phone": "19900000249",
+      "email": "person249@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 51,
+    "values": {
+      "name": "合成人员250",
+      "phone": "19900000250",
+      "email": "person250@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 52,
+    "values": {
+      "name": "合成人员251",
+      "phone": "19900000251",
+      "email": "person251@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 53,
+    "values": {
+      "name": "合成人员252",
+      "phone": "19900000252",
+      "email": "person252@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 54,
+    "values": {
+      "name": "合成人员253",
+      "phone": "19900000253",
+      "email": "person253@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 55,
+    "values": {
+      "name": "合成人员254",
+      "phone": "19900000254",
+      "email": "person254@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 56,
+    "values": {
+      "name": "合成人员255",
+      "phone": "19900000255",
+      "email": "person255@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 57,
+    "values": {
+      "name": "合成人员256",
+      "phone": "19900000256",
+      "email": "person256@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 58,
+    "values": {
+      "name": "合成人员257",
+      "phone": "19900000257",
+      "email": "person257@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 59,
+    "values": {
+      "name": "合成人员258",
+      "phone": "19900000258",
+      "email": "person258@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 60,
+    "values": {
+      "name": "合成人员259",
+      "phone": "19900000259",
+      "email": "person259@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 61,
+    "values": {
+      "name": "合成人员260",
+      "phone": "19900000260",
+      "email": "person260@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 62,
+    "values": {
+      "name": "合成人员261",
+      "phone": "19900000261",
+      "email": "person261@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 63,
+    "values": {
+      "name": "合成人员262",
+      "phone": "19900000262",
+      "email": "person262@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 64,
+    "values": {
+      "name": "合成人员263",
+      "phone": "19900000263",
+      "email": "person263@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 65,
+    "values": {
+      "name": "合成人员264",
+      "phone": "19900000264",
+      "email": "person264@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 66,
+    "values": {
+      "name": "合成人员265",
+      "phone": "19900000265",
+      "email": "person265@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 67,
+    "values": {
+      "name": "合成人员266",
+      "phone": "19900000266",
+      "email": "person266@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 68,
+    "values": {
+      "name": "合成人员267",
+      "phone": "19900000267",
+      "email": "person267@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 69,
+    "values": {
+      "name": "合成人员268",
+      "phone": "19900000268",
+      "email": "person268@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 70,
+    "values": {
+      "name": "合成人员269",
+      "phone": "19900000269",
+      "email": "person269@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 71,
+    "values": {
+      "name": "合成人员270",
+      "phone": "19900000270",
+      "email": "person270@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 72,
+    "values": {
+      "name": "合成人员271",
+      "phone": "19900000271",
+      "email": "person271@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 73,
+    "values": {
+      "name": "合成人员272",
+      "phone": "19900000272",
+      "email": "person272@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 74,
+    "values": {
+      "name": "合成人员273",
+      "phone": "19900000273",
+      "email": "person273@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 75,
+    "values": {
+      "name": "合成人员274",
+      "phone": "19900000274",
+      "email": "person274@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 76,
+    "values": {
+      "name": "合成人员275",
+      "phone": "19900000275",
+      "email": "person275@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 77,
+    "values": {
+      "name": "合成人员276",
+      "phone": "19900000276",
+      "email": "person276@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 78,
+    "values": {
+      "name": "合成人员277",
+      "phone": "19900000277",
+      "email": "person277@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 79,
+    "values": {
+      "name": "合成人员278",
+      "phone": "19900000278",
+      "email": "person278@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 80,
+    "values": {
+      "name": "合成人员279",
+      "phone": "19900000279",
+      "email": "person279@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 81,
+    "values": {
+      "name": "合成人员280",
+      "phone": "19900000280",
+      "email": "person280@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 82,
+    "values": {
+      "name": "合成人员281",
+      "phone": "19900000281",
+      "email": "person281@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 83,
+    "values": {
+      "name": "合成人员282",
+      "phone": "19900000282",
+      "email": "person282@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 84,
+    "values": {
+      "name": "合成人员283",
+      "phone": "19900000283",
+      "email": "person283@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 85,
+    "values": {
+      "name": "合成人员284",
+      "phone": "19900000284",
+      "email": "person284@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 86,
+    "values": {
+      "name": "合成人员285",
+      "phone": "19900000285",
+      "email": "person285@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 87,
+    "values": {
+      "name": "合成人员286",
+      "phone": "19900000286",
+      "email": "person286@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 88,
+    "values": {
+      "name": "合成人员287",
+      "phone": "19900000287",
+      "email": "person287@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 89,
+    "values": {
+      "name": "合成人员288",
+      "phone": "19900000288",
+      "email": "person288@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 90,
+    "values": {
+      "name": "合成人员289",
+      "phone": "19900000289",
+      "email": "person289@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 91,
+    "values": {
+      "name": "合成人员290",
+      "phone": "19900000290",
+      "email": "person290@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 92,
+    "values": {
+      "name": "合成人员291",
+      "phone": "19900000291",
+      "email": "person291@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 93,
+    "values": {
+      "name": "合成人员292",
+      "phone": "19900000292",
+      "email": "person292@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 94,
+    "values": {
+      "name": "合成人员293",
+      "phone": "19900000293",
+      "email": "person293@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 95,
+    "values": {
+      "name": "合成人员294",
+      "phone": "19900000294",
+      "email": "person294@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 96,
+    "values": {
+      "name": "合成人员295",
+      "phone": "19900000295",
+      "email": "person295@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 97,
+    "values": {
+      "name": "合成人员296",
+      "phone": "19900000296",
+      "email": "person296@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 98,
+    "values": {
+      "name": "合成人员297",
+      "phone": "19900000297",
+      "email": "person297@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 99,
+    "values": {
+      "name": "合成人员298",
+      "phone": "19900000298",
+      "email": "person298@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 100,
+    "values": {
+      "name": "合成人员299",
+      "phone": "19900000299",
+      "email": "person299@example.invalid",
+      "job": "内容运营",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  },
+  {
+    "file": "03-人工台账.csv",
+    "row": 101,
+    "values": {
+      "name": "合成人员300",
+      "phone": "19900000300",
+      "email": "person300@example.invalid",
+      "job": "数据分析",
+      "channel": "员工推荐",
+      "applied_at": "2026-09-18",
+      "stage": "一面",
+      "result": "通过",
+      "updated_at": "2026-09-20",
+      "note": "仅供合成数据演示"
+    }
+  }
+]

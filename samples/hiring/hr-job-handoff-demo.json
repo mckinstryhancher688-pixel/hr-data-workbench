@@ -1,0 +1,46 @@
+{
+  "format": "hr-job-handoff/1",
+  "simulation": true,
+  "source": {
+    "system": "hr-data-workbench",
+    "batch_id": "4eed99817c6c4bb7bff729a6fe32a2ed",
+    "request_id": "R1",
+    "revision": 5,
+    "as_of": "2026-10-08"
+  },
+  "position": {
+    "id": "P1",
+    "title": "数据分析师",
+    "department": "业务分析部"
+  },
+  "jd": {
+    "id": "ca17cd206a54",
+    "name": "业务补充版",
+    "text": "岗位名称：数据分析师\n工作职责：维护经营指标口径，分析业务数据，输出周度分析报告。\n任职要求：能够使用 SQL 和 Excel，能清晰说明分析结论及依据。\n工作地点：上海",
+    "fields": {
+      "title": {
+        "value": "数据分析师",
+        "quote": "数据分析师"
+      },
+      "responsibilities": {
+        "value": "维护经营指标口径，分析业务数据，输出周度分析报告。",
+        "quote": "维护经营指标口径，分析业务数据，输出周度分析报告。"
+      },
+      "requirements": {
+        "value": "能够使用 SQL 和 Excel，能清晰说明分析结论及依据。",
+        "quote": "能够使用 SQL 和 Excel，能清晰说明分析结论及依据。"
+      },
+      "location": {
+        "value": "上海",
+        "quote": "上海"
+      }
+    },
+    "checked_by": "核对员",
+    "checked_at": "2026-11-01T06:54:11.846107+00:00"
+  },
+  "calibration": {
+    "by": "负责人",
+    "note": "已核对编制、版本与原文",
+    "at": "2026-11-01T06:54:11.859118+00:00"
+  }
+}

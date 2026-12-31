@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-10-08",
+  "initial": {
+    "departments": 3,
+    "positions": 2,
+    "requests": 3,
+    "P1": {
+      "available": 1,
+      "requested": 2,
+      "remaining": -1
+    },
+    "P2": {
+      "available": 0,
+      "requested": 1,
+      "remaining": -1
+    }
+  },
+  "after_cancel_R2": {
+    "P1": {
+      "available": 1,
+      "requested": 1,
+      "remaining": 0
+    },
+    "requests_retained": 3
+  },
+  "after_select_latest_and_confirm_R1": {
+    "ready": 1,
+    "cancelled": 1,
+    "blocked": 1
+  },
+  "after_P1_current_becomes_3": {
+    "R1_confirmation_valid": false
+  },
+  "after_undo": {
+    "R1_confirmation_valid": true
+  },
+  "note": "Excel 导入不自动附加 JD；可粘贴本目录的两个文本。页面体验合成案例已附加两版 JD。"
+}
